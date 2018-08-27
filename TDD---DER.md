@@ -1,0 +1,1 @@
+Les dejamos el [link](https://drive.google.com/file/d/16Z4wXRmn1rNcF_rO4aYQDAGcwQRNOuiB/view?usp=sharing) de descarga a la PPT usada en la clase de DER.
